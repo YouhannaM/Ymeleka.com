@@ -3,7 +3,7 @@ import React from 'react';
 
 import ThemeToggle from './ThemeToggle';
 
-/** Monogram home link, a Gallery or Home link, and the theme switch. */
+/** Monogram home link, the theme switch, and a Home link on the (hidden) gallery. */
 export default function SiteNav({ page }: { page: 'home' | 'gallery' }) {
   return (
     <nav className="nav" aria-label="Site">
@@ -33,13 +33,9 @@ export default function SiteNav({ page }: { page: 'home' | 'gallery' }) {
         </svg>
       </Link>
       <div className="nav-right">
-        {page === 'gallery' ? (
+        {page === 'gallery' && (
           <Link href="/" className="nav-link nav-back">
             <span aria-hidden="true">&larr;</span> Home
-          </Link>
-        ) : (
-          <Link href="/gallery" className="nav-link">
-            Gallery
           </Link>
         )}
         <ThemeToggle />
