@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   description:
     'Four pencil sketches of the places that shaped Youhanna Meleka: Cairo, Happy Valley, California and Ithaca.',
   alternates: { canonical: '/gallery' },
+  robots: { index: false, follow: false },
 };
 
 const SKETCHES: { key: string; label: string }[] = [
